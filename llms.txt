@@ -1,0 +1,15 @@
+# BanaoPage
+
+> BanaoPage is a no-code landing page builder made simple for India, with Smart Telegram Tracking that counts real Telegram join requests and confirmed joins — not just button clicks.
+
+## What it does
+- Build landing pages in minutes from ready templates (Telegram channel, trading signals, course, ebook, product launch, webinar) with a drag-and-drop builder; no code needed.
+- Every published page gets its own address like https://banaopage.vercel.app/your-page and is responsive on mobile and desktop.
+- Smart Telegram Tracking: connect a Telegram bot to count real join requests and confirmed joins per page.
+- Analytics: views, clicks, join requests and confirmed joins per page, with CSV export.
+- Pages sync to the cloud and can be opened from any browser.
+- Free plan available; paid plans for more pages and tracking.
+
+## Key pages
+- Home: https://banaopage.vercel.app/
+- Templates, pricing and FAQ are sections of the home app (hash routes #/templates, #/pricing, #/faq).
